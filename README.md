@@ -11,6 +11,8 @@
 
 ## News
 
+- **[2026.12.02]** **Our paper CAPO (Critic-Guided Action-Aligned Policy Optimization) has been accepted to AAAI 2027!** Built upon Agent-R1, CAPO introduces action-level credit assignment and action-aware policy optimization to enhance multi-turn LLM agent training. [[Paper](https://arxiv.org/abs/2604.18401)]
+
 - **[2026.09]** **Our Claw-R1 demo paper, AgentWorld, has been accepted to the IEEE ICDM 2026 Demo Track!** AgentWorld collects multi-turn interactions from diverse agent runtimes and turns them into structured data for training LLM agents. [[Paper](https://arxiv.org/abs/2606.09138)]
 
 - **[2026.06]** **Claw-R1 Demo Technical Report Updated.** We updated the Claw-R1 Demo technical report: [https://arxiv.org/abs/2606.09138](https://arxiv.org/abs/2606.09138).
